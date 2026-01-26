@@ -1,0 +1,5 @@
+langchain
+python-dotenv
+langchain-huggingface
+pypdf
+langchain-community
